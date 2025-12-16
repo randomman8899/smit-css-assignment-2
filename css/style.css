@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Raleway", sans-serif;
+}
+
+.container{
+    max-width: 70%;
+    margin: 0 auto;
+}
+h1, h2, h3, h4, h5, h6{
+    font-weight: 300;
+}
+
+#first{
+    position: relative;
+    height: 80vh;
+}
+
+.hero-text{
+    max-width: 30%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+}
+
+.hero-text>h1, h2{
+    margin-bottom: 20px;
+}
+
+.hero-text>.btn{
+    margin-top: 10px;
+}
+
+#second, #third{
+    position: relative;
+    height: 500px;
+}
+
+.img-bg{
+    background-image: url("../img/bg.jpeg");
+    background-size: cover;
+    /* overflow: hidden; */
+}
+
+.btn{
+    background-color: #32c3f0;
+    border: none;
+    outline: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    color: white;
+    font-weight: bold;
+}
+
+.info-row{
+    width: 70%;
+    margin: 0 auto;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.info-item{
+    text-align: center;
+    display: inline-block;
+    max-width: 32%;
+    color: white;
+}
+
+.info-item>h1,h2{
+    margin-bottom: 10px;
+}
+
+.info-item>h1{
+    color: #1fdac2;
+}
+
+.info-item>p{
+    opacity: 80%;
+}
+
+.mission-data{
+    max-width: 500px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.mission-data>h1, p{
+    margin-bottom: 20px;
+}
+
+.mission-data>p{
+    line-height: 22px;
+    font-size: 14px;
+    opacity: 80%;
+}
+
+#forth{
+    height: 700px;
+    position: relative;
+}
+
+.forth-data{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.forth-data>h1,.res-para{
+    margin-bottom: 20px;
+}
+
+.res-img{
+    display: inline-block;
+    height: 200px;
+    width: 48%;
+    line-height: 200px;
+    border: 2px dashed white;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    margin-right: 10px;
+    opacity: 90%;
+}
+
+.phone-image{
+    height: 530px;
+    width: 270px;
+    position: absolute;
+    top: 70px;
+    right: 20%;
+    z-index: 100;
+}
+
